@@ -1,0 +1,58 @@
+[
+  {
+    "speaker": "Speaker A (clean baseline)",
+    "id": "student_a",
+    "voice": "Daniel",
+    "duration_seconds": 24.4,
+    "whisper_text": "Good afternoon. In this recording I am evaluating how accurately a speech-to-text system captures my words. Our client processes about 400 hours of meeting audio every month. And before we deploy Whisper at scale we need to measure its word error rate. The main factors are the speaker's accent, the pace of speech, and any background noise. This is a clean, clearly spoken baseline sample.",
+    "ground_truth": "Good afternoon. In this recording I am evaluating how accurately a speech to text system captures my words. Our client processes about four hundred hours of meeting audio every month, and before we deploy Whisper at scale we need to measure its word error rate. The main factors are the speaker's accent, the pace of speech, and any background noise. This is a clean, clearly spoken baseline sample.",
+    "wer": {
+      "wer": 0.0735,
+      "accuracy": 0.9265,
+      "substitutions": 2,
+      "insertions": 0,
+      "deletions": 3,
+      "hits": 63,
+      "reference_words": 68,
+      "hypothesis_words": 65
+    },
+    "cost": {
+      "price_per_minute_usd": 0.006,
+      "clip_seconds": 24.4,
+      "clip_cost_usd": 0.00244,
+      "monthly_scenarios_usd": {
+        "100_hours_per_month": 36.0,
+        "400_hours_per_month": 144.0,
+        "1000_hours_per_month": 360.0
+      }
+    }
+  },
+  {
+    "speaker": "Speaker B (faster, noisy)",
+    "id": "student_b",
+    "voice": "Karen",
+    "duration_seconds": 20.1,
+    "whisper_text": "Hi there, this is a second test sample recorded with a different voice and a bit of background noise. I am speaking a little faster than usual to see how the transcription holds up. We will compare the word error rate between the two recordings and look for patterns. Numbers like 19, 42, and 2026 can be tricky, and so can names such as Priya and Ironhat.",
+    "ground_truth": "Hi there, this is a second test sample recorded with a different voice and a bit of background noise. I am speaking a little faster than usual to see how the transcription holds up. We will compare the word error rate between the two recordings and look for patterns. Numbers like nineteen, forty two, and two thousand twenty six can be tricky, and so can names such as Priya and Ironhack.",
+    "wer": {
+      "wer": 0.1127,
+      "accuracy": 0.8873,
+      "substitutions": 4,
+      "insertions": 0,
+      "deletions": 4,
+      "hits": 63,
+      "reference_words": 71,
+      "hypothesis_words": 67
+    },
+    "cost": {
+      "price_per_minute_usd": 0.006,
+      "clip_seconds": 20.1,
+      "clip_cost_usd": 0.00201,
+      "monthly_scenarios_usd": {
+        "100_hours_per_month": 36.0,
+        "400_hours_per_month": 144.0,
+        "1000_hours_per_month": 360.0
+      }
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "price_per_minute_usd": 0.006,
+  "clip_seconds": 24.4,
+  "clip_cost_usd": 0.00244,
+  "monthly_scenarios_usd": {
+    "100_hours_per_month": 36.0,
+    "400_hours_per_month": 144.0,
+    "1000_hours_per_month": 360.0
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "whisper_text": "Good afternoon. In this recording I am evaluating how accurately a speech-to-text system captures my words. Our client processes about 400 hours of meeting audio every month. And before we deploy Whisper at scale we need to measure its word error rate. The main factors are the speaker's accent, the pace of speech, and any background noise. This is a clean, clearly spoken baseline sample.",
+  "ground_truth": "Good afternoon. In this recording I am evaluating how accurately a speech to text system captures my words. Our client processes about four hundred hours of meeting audio every month, and before we deploy Whisper at scale we need to measure its word error rate. The main factors are the speaker's accent, the pace of speech, and any background noise. This is a clean, clearly spoken baseline sample.",
+  "duration_seconds": 24.4
+}

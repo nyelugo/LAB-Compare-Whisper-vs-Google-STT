@@ -1,0 +1,5 @@
+{
+  "whisper_text": "Hi there, this is a second test sample recorded with a different voice and a bit of background noise. I am speaking a little faster than usual to see how the transcription holds up. We will compare the word error rate between the two recordings and look for patterns. Numbers like 19, 42, and 2026 can be tricky, and so can names such as Priya and Ironhat.",
+  "ground_truth": "Hi there, this is a second test sample recorded with a different voice and a bit of background noise. I am speaking a little faster than usual to see how the transcription holds up. We will compare the word error rate between the two recordings and look for patterns. Numbers like nineteen, forty two, and two thousand twenty six can be tricky, and so can names such as Priya and Ironhack.",
+  "duration_seconds": 20.1
+}

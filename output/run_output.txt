@@ -1,0 +1,16 @@
+
+[student_a] Speaker A (clean baseline)
+  student_a: student_a.wav  (24.4s, voice=Daniel, rate=175)
+  transcribing with Whisper...
+  WER: 7.3%   accuracy: 92.7%   (sub 2, ins 0, del 3)
+
+[student_b] Speaker B (faster, noisy)
+  student_b: student_b.wav  (20.1s, voice=Karen, rate=210)
+  transcribing with Whisper...
+  WER: 11.3%   accuracy: 88.7%   (sub 4, ins 0, del 4)
+
+[Reports]
+  wrote REPORT.md
+  wrote PAIR_COMPARISON.md
+
+Done. See REPORT.md, PAIR_COMPARISON.md and the output/ folder.
