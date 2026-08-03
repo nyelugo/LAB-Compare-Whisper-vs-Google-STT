@@ -106,12 +106,16 @@ NORMALISE = jiwer.Compose([
 # --------------------------------------------------------------------------
 
 def get_client() -> OpenAI:
-    """Build an OpenAI client from OPENAI_API_KEY in .env (fail early if absent)."""
+    """Build an OpenAI client from OPENAI_API_KEY in the shared store (fail early if absent)."""
+    # Shared Ironhack key store first — one file for every lab, kept outside any
+    # repo so it cannot be committed. A per-lab .env is an optional override and
+    # is not expected to exist.
+    load_dotenv(Path.home() / ".config/ironhack/.env.local")
     load_dotenv(ROOT / ".env", override=True)
     key = os.getenv("OPENAI_API_KEY")
     if not key or key.startswith("sk-your-key"):
         print("ERROR: no usable OPENAI_API_KEY found.")
-        print("Fix it:  cp .env.example .env   then paste your real key into .env")
+        print("Fix it:  add OPENAI_API_KEY to ~/.config/ironhack/.env.local")
         sys.exit(1)
     return OpenAI(api_key=key)
 
@@ -169,7 +173,7 @@ def transcribe(client: OpenAI, path: Path) -> str:
         with path.open("rb") as fh:
             return client.audio.transcriptions.create(model=MODEL, file=fh, response_format="text").strip()
     except AuthenticationError:
-        print("ERROR: the API rejected your key. Check OPENAI_API_KEY in .env.")
+        print("ERROR: the API rejected your key. Check OPENAI_API_KEY in ~/.config/ironhack/.env.local")
         sys.exit(1)
 
 
